@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create the perfect reading atmosphere with ambient sounds">
+    <title>Reading Flow - Readify</title>
+    <link rel="stylesheet" href="css/style.css">
+  
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">📚 Readify</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Book Explorer</a></li>
+                <li><a href="tracker.html">Progress Tracker</a></li>
+                <li><a href="recommender.html">Recommender</a></li>
+                <li><a href="flow.html" class="active">Reading Flow</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="flow-main">
+        <div class="container">
+            <header class="page-header">
+                <h1>Reading Flow</h1>
+                <p>Create the perfect atmosphere for your reading session</p>
+            </header>
+
+            <section class="ambient-sounds-section">
+                <h2>Ambient Sounds</h2>
+                <p class="section-description">Choose a cozy background sound to enhance your reading experience</p>
+                
+                <div class="sound-controls">
+                    <button class="sound-btn" data-sound="rain">
+                        <span class="sound-icon">🌧️</span>
+                        <span class="sound-name">Rain</span>
+                        <span class="sound-status"></span>
+                    </button>
+                    <button class="sound-btn" data-sound="fireplace">
+                        <span class="sound-icon">🔥</span>
+                        <span class="sound-name">Fireplace</span>
+                        <span class="sound-status"></span>
+                    </button>
+                    <button class="sound-btn" data-sound="ocean">
+                        <span class="sound-icon">🌊</span>
+                        <span class="sound-name">Ocean</span>
+                        <span class="sound-status"></span>
+                    </button>
+                    <button class="sound-btn" data-sound="forest">
+                        <span class="sound-icon">🌲</span>
+                        <span class="sound-name">Forest</span>
+                        <span class="sound-status"></span>
+                    </button>
+                    <button class="sound-btn" data-sound="cafe">
+                        <span class="sound-icon">☕</span>
+                        <span class="sound-name">Café</span>
+                        <span class="sound-status"></span>
+                    </button>
+                </div>
+
+                <div class="volume-control">
+                    <label for="volumeSlider">Volume</label>
+                    <input type="range" id="volumeSlider" min="0" max="100" value="50">
+                    <span id="volumeValue">50%</span>
+                </div>
+            </section>
+
+            <section class="completed-books-section">
+                <h2>Completed Books</h2>
+                <p class="section-description">Keep track of all the books you've finished</p>
+                
+                <button id="addCompletedBook" class="btn-primary">Add Completed Book</button>
+                
+                <div id="completedBooksList" class="completed-books-list"></div>
+                <p id="noCompletedBooks" class="no-books-message">No completed books yet. Add your first one above!</p>
+            </section>
+        </div>
+    </main>
+
+    <div class="modal" id="addBookModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content modal-small">
+            <button class="modal-close" id="closeAddModal" aria-label="Close modal">&times;</button>
+            <h2>Add Completed Book</h2>
+            <form id="addBookForm">
+                <div class="form-group">
+                    <label for="completedTitle">Book Title</label>
+                    <input type="text" id="completedTitle" required placeholder="Enter book title">
+                </div>
+                <div class="form-group">
+                    <label for="completedAuthor">Author</label>
+                    <input type="text" id="completedAuthor" required placeholder="Enter author name">
+                </div>
+                <div class="form-group">
+                    <label for="completedDate">Date Completed</label>
+                    <input type="date" id="completedDate" required>
+                </div>
+                <button type="submit" class="btn-primary">Add Book</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>📚 Readify</h3>
+                    <p>Your personal reading companion</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                       <li><a href="index.html">Home</a></li>
+                        <li><a href="explorer.html">Book Explorer</a></li>
+                        <li><a href="tracker.html">Progress Tracker</a></li>
+                        <li><a href="recommender.html">Recommender</a></li>
+                        <li><a href="flow.html">Reading Flow</a></li>
+                         <li><a href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="feedback.html">Contact Us</a></li>
+                        <li><a href="feedback.html#faq">FAQ</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Readify. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="common.js"></script>
+    <script src="js/flow.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Readify - Your personal book companion for tracking reading progress and discovering new books">
+    <title>Readify - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+   
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">📚 Readify</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="explorer.html">Book Explorer</a></li>
+                <li><a href="tracker.html">Progress Tracker</a></li>
+                <li><a href="recommender.html">Recommender</a></li>
+                <li><a href="flow.html">Reading Flow</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="quote-section">
+                    <div class="quote-container" id="quoteContainer">
+                        <p class="quote-text" id="quoteText"></p>
+                        <p class="quote-author" id="quoteAuthor"></p>
+                    </div>
+                    <div class="quote-controls">
+                        <button class="quote-btn" id="prevQuote" aria-label="Previous quote">←</button>
+                        <div class="quote-indicators" id="quoteIndicators"></div>
+                        <button class="quote-btn" id="nextQuote" aria-label="Next quote">→</button>
+                    </div>
+                </div>
+                <div class="hero-image" id="heroImage">
+                    <img src="images/hero.jpg" alt="Reading books illustration">
+                </div>
+            </div>
+        </section>
+
+        <section class="author-section">
+            <div class="container">
+                <h2 class="section-title">Author of the Day</h2>
+                <div class="author-card" id="authorCard">
+                    <div class="author-image"></div>
+                    <div class="author-info">
+                        <h3 id="authorName"></h3>
+                        <p id="authorBio"></p>
+                        <p class="author-notable">Notable Work: <span id="authorBook"></span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-card">
+                    <h2>Stay Updated</h2>
+                    <p>Get book recommendations and reading tips delivered to your inbox</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                    <p id="newsletterMessage" class="newsletter-message"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>📚 Readify</h3>
+                    <p>Your personal reading companion</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                         <li><a href="index.html">Home</a></li>
+                        <li><a href="explorer.html">Book Explorer</a></li>
+                        <li><a href="tracker.html">Progress Tracker</a></li>
+                        <li><a href="recommender.html">Recommender</a></li>
+                        <li><a href="flow.html">Reading Flow</a></li>
+                         <li><a href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="feedback.html">Contact Us</a></li>
+                        <li><a href="feedback.html#faq">FAQ</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Readify.All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="common.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

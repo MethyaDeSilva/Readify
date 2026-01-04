@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact us and find answers to frequently asked questions">
+    <title>Feedback & Support - Readify</title>
+    <link rel="stylesheet" href="css/style.css">
+   
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">📚 Readify</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Book Explorer</a></li>
+                <li><a href="tracker.html">Progress Tracker</a></li>
+                <li><a href="recommender.html">Recommender</a></li>
+                <li><a href="flow.html">Reading Flow</a></li>
+                <li><a href="feedback.html" class="active">Feedback</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="feedback-main">
+        <div class="container">
+            <header class="page-header">
+                <h1>Feedback & Support</h1>
+                <p>We'd love to hear from you</p>
+            </header>
+
+            <div class="feedback-content">
+                <section class="contact-section">
+                    <h2>Contact Us</h2>
+                    <form id="feedbackForm" class="feedback-form">
+                        <div class="form-group">
+                            <label for="userName">Name <span class="required">*</span></label>
+                            <input type="text" id="userName" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userEmail">Email <span class="required">*</span></label>
+                            <input type="email" id="userEmail" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userMessage">Message <span class="required">*</span></label>
+                            <textarea id="userMessage" rows="6" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+
+                    <div id="successMessage" class="success-message">
+                        <div class="success-icon">✓</div>
+                        <h3>Thank You!</h3>
+                        <p>Your message has been received. We'll get back to you soon.</p>
+                    </div>
+                </section>
+
+                <section class="faq-section" id="faq">
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="faq-accordion">
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>How do I track my reading progress?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Visit the Reading Progress Tracker page, enter your book details including total pages, pages read, and your daily reading speed. Our calculator will show you your completion percentage and estimated finish date. You can save multiple books to track them all!</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>Can I save my favorite books?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Yes! Use the Book Recommender to save books to your personal reading list. You can also track completed books in the Reading Flow section. All your data is stored locally in your browser.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>How does the Book Recommender work?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Select your preferred genre and book length, and our recommender will randomly suggest a book from our curated collection that matches your criteria. Don't like the suggestion? Just click "Pick Again" for another recommendation.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>What are the ambient sounds for?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>The Reading Flow page offers five cozy ambient sounds including rain, fireplace, ocean, forest, and café. These sounds help create a relaxing atmosphere perfect for reading. You can adjust the volume to your preference and toggle sounds on or off at any time.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>Will my data be saved if I close the browser?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Yes! We use localStorage to save all your data including reading progress, saved books, completed books, and your reading list. Your data persists across browser sessions, but it's stored locally on your device only.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>Is Readify available on mobile devices?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Absolutely! Readify is fully responsive and works beautifully on mobile phones, tablets, and desktop computers. Our mobile-friendly design ensures you have a great experience on any device.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>📚 Readify</h3>
+                    <p>Your personal reading companion</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="explorer.html">Book Explorer</a></li>
+                        <li><a href="tracker.html">Progress Tracker</a></li>
+                        <li><a href="recommender.html">Recommender</a></li>
+                        <li><a href="flow.html">Reading Flow</a></li>
+                         <li><a href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="feedback.html">Contact Us</a></li>
+                        <li><a href="feedback.html#faq">FAQ</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Readify. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="common.js"></script>
+    <script src="js/feedback.js"></script>
+</body>
+</html>

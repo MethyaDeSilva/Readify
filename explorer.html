@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our curated collection of books - filter by genre and author">
+    <title>Book Explorer - Readify</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">📚 Readify</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html" class="active">Book Explorer</a></li>
+                <li><a href="tracker.html">Progress Tracker</a></li>
+                <li><a href="recommender.html">Recommender</a></li>
+                <li><a href="flow.html">Reading Flow</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="explorer-main">
+        <div class="container">
+            <header class="page-header">
+                <h1>Book Explorer</h1>
+                <p>Discover your next great read from our curated collection</p>
+            </header>
+
+            <div class="explorer-controls">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search by title or author...">
+                </div>
+                <div class="filter-group">
+                    <label for="genreFilter">Filter by Genre:</label>
+                    <select id="genreFilter">
+                        <option value="all">All Genres</option>
+                        <option value="fiction">Fiction</option>
+                        <option value="fantasy">Fantasy</option>
+                        <option value="sci-fi">Sci-Fi</option>
+                        <option value="mystery">Mystery</option>
+                        <option value="romance">Romance</option>
+                        <option value="thriller">Thriller</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="books-grid" id="booksGrid"></div>
+
+            <div class="no-results" id="noResults">
+                <p>No books found matching your criteria</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal" id="bookModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="book-cover" id="modalCover"></div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p class="modal-author" id="modalAuthor"></p>
+                    <p class="modal-genre" id="modalGenre"></p>
+                    
+                    <div class="modal-section">
+                        <h3>Synopsis</h3>
+                        <p id="modalSynopsis"></p>
+                    </div>
+
+                    <div class="modal-section" id="seriesSection">
+                        <h3>Series Information</h3>
+                        <ul id="modalSeries"></ul>
+                    </div>
+
+                    <div class="modal-section">
+                        <h3>Ratings & Reviews</h3>
+                        <div class="ratings-table-wrapper">
+                            <table id="modalRatings">
+                                <thead>
+                                    <tr>
+                                        <th>Source</th>
+                                        <th>Rating</th>
+                                        <th>Reviews</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>📚 Readify</h3>
+                    <p>Your personal reading companion</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="explorer.html">Book Explorer</a></li>
+                        <li><a href="tracker.html">Progress Tracker</a></li>
+                        <li><a href="recommender.html">Recommender</a></li>
+                        <li><a href="flow.html">Reading Flow</a></li>
+                         <li><a href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                          <li><a href="feedback.html">Contact Us</a></li>
+                        <li><a href="feedback.html#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Readify. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="common.js"></script>
+    <script src="js/books-data.js"></script>
+    <script src="js/explorer.js"></script>
+</body>
+</html>

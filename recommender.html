@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get personalized book recommendations based on your preferences">
+    <title>Book Recommender - Readify</title>
+    <link rel="stylesheet" href="css/style.css">
+   
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">📚 Readify</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Book Explorer</a></li>
+                <li><a href="tracker.html">Progress Tracker</a></li>
+                <li><a href="recommender.html" class="active">Recommender</a></li>
+                <li><a href="flow.html">Reading Flow</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="recommender-main">
+        <div class="container">
+            <header class="page-header">
+                <h1>Book Recommender</h1>
+                <p>Let us help you discover your next favorite book</p>
+            </header>
+
+            <div class="recommender-content">
+                <div class="preferences-card">
+                    <h2>Tell Us Your Preferences</h2>
+                    <form id="recommendForm" class="recommend-form">
+                        <div class="form-group">
+                            <label for="genreSelect">Genre</label>
+                            <select id="genreSelect" required>
+                                <option value="">Select a genre</option>
+                                <option value="fiction">Fiction</option>
+                                <option value="fantasy">Fantasy</option>
+                                <option value="sci-fi">Sci-Fi</option>
+                                <option value="mystery">Mystery</option>
+                                <option value="romance">Romance</option>
+                                <option value="thriller">Thriller</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lengthSelect">Book Length</label>
+                            <select id="lengthSelect" required>
+                                <option value="">Select length preference</option>
+                                <option value="short">Short (Under 250 pages)</option>
+                                <option value="medium">Medium (250-400 pages)</option>
+                                <option value="long">Long (Over 400 pages)</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Get Recommendation</button>
+                    </form>
+                </div>
+
+                <div class="recommendation-result" id="recommendationResult">
+                    <div class="thinking-animation" id="thinkingAnimation">
+                        <div class="thinking-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <p>Finding the perfect book for you...</p>
+                    </div>
+
+                    <div class="book-recommendation" id="bookRecommendation">
+                        <div class="recommended-book-cover" id="recommendedCover"></div>
+                        <div class="recommended-info">
+                            <h3 id="recommendedTitle"></h3>
+                            <p class="recommended-author" id="recommendedAuthor"></p>
+                            <p class="recommended-genre" id="recommendedGenre"></p>
+                            <p class="recommended-pages" id="recommendedPages"></p>
+                            <p class="recommended-synopsis" id="recommendedSynopsis"></p>
+                            
+                            <div class="recommendation-actions">
+                                <button id="pickAgain" class="btn-secondary">Pick Again</button>
+                                <button id="saveToList" class="btn-primary">Save to Reading List</button>
+                            </div>
+                            <p id="saveListMessage" class="save-message"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reading-list-section">
+                <h2>Your Reading List</h2>
+                <div id="readingList" class="reading-list"></div>
+                <p id="emptyListMessage" class="empty-list-message">Your reading list is empty. Save some recommendations to get started!</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>📚 Readify</h3>
+                    <p>Your personal reading companion</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="explorer.html">Book Explorer</a></li>
+                        <li><a href="tracker.html">Progress Tracker</a></li>
+                        <li><a href="recommender.html">Recommender</a></li>
+                        <li><a href="flow.html">Reading Flow</a></li>
+                         <li><a href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="feedback.html">Contact Us</a></li>
+                        <li><a href="feedback.html#faq">FAQ</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Readify. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="common.js"></script>
+    <script src="js/books-data.js"></script>
+    <script src="js/recommender.js"></script>
+</body>
+</html>
